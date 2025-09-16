@@ -73,7 +73,13 @@ We take appropriate measures to safeguard your data against unauthorized access,
 
 ---
 
-## 7. User Rights
+## 7. User Responsibility
+
+You are responsible for keeping your device and access to the App secure. We are not liable for any issues, such as data loss or security breaches, that result from a compromised device. This includes, but is not limited to, devices that have been "jailbroken" or "rooted," or are infected with malware. It is your responsibility to ensure your device remains secure.
+
+---
+
+## 8. User Rights
 
 Depending on your jurisdiction (e.g., GDPR, CCPA), you may have the following rights:
 
@@ -86,7 +92,7 @@ To exercise your rights, please contact us at the email address below.
 
 ---
 
-## 8. Advertisements and Opt-Out
+## 9. Advertisements and Opt-Out
 
 - The App displays ads through **AdMob**.
 - You can manage or opt out of personalized advertising by adjusting your device settings:
@@ -96,13 +102,13 @@ To exercise your rights, please contact us at the email address below.
 
 ---
 
-## 9. Changes to this Privacy Policy
+## 10. Changes to this Privacy Policy
 
 We may update this Privacy Policy from time to time. Any changes will be posted within the App and on our official listing. Continued use of the App after updates means you accept the revised policy.
 
 ---
 
-## 10. Contact Us
+## 11. Contact Us
 
 If you have any questions or concerns about this Privacy Policy, please contact us:
 
